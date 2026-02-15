@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { cn } from '@/lib/utils';
-import { Power } from 'lucide-react';
+import { BotMessageSquare } from 'lucide-react';
 
 export default function Home() {
   const [isActive, setIsActive] = useState(false);
@@ -28,7 +28,7 @@ export default function Home() {
           aria-label={isActive ? 'Deactivate AI Responder' : 'Activate AI Responder'}
         >
           <div className="text-center">
-            <Power className="mx-auto h-20 w-20" strokeWidth={1.5}/>
+            <BotMessageSquare className="mx-auto h-20 w-20" strokeWidth={1.5}/>
             <p className="mt-2 text-2xl font-bold">
               {isActive ? 'ACTIVE' : 'INACTIVE'}
             </p>
