@@ -1,4 +1,4 @@
-import { PlaceHolderImages } from './placeholder-images';
+import placeholderData from './placeholder-images.json';
 
 export type CallLog = {
   id: string;
@@ -21,7 +21,7 @@ export type AiArchive = {
 const now = new Date();
 
 const getAvatarUrl = (id: string) => {
-    const image = PlaceHolderImages.find(img => img.id === id);
+    const image = placeholderData.placeholderImages.find(img => img.id === id);
     return image ? image.imageUrl : 'https://picsum.photos/seed/default/100/100';
 }
 
